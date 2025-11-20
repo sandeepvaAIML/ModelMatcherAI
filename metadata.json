@@ -1,0 +1,5 @@
+{
+  "name": "ModelMatcher AI",
+  "description": "Evaluate and choose the best AI model for your specific use case using Gemini 2.5 reasoning and comparative analytics.",
+  "requestFramePermissions": []
+}
